@@ -1,7 +1,7 @@
 mysql:5.7.44
 redis:6.2.14
-kafka:3.2.1
-zookeeper:3.6.3
+bitnami/kafka:3.2.1
+bitnami/zookeeper:3.8.0
 neo4j:4.4.11
 flink:1.13.6
 flink:1.18.1
