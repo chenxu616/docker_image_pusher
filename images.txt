@@ -2,7 +2,6 @@ mysql:5.7.44
 redis:6.2.14
 neo4j:4.4.11
 flink:1.13.6
-flink:1.18.1
 elasticsearch:7.17.13
 clickhouse:23.3
 mongodb:6.0
