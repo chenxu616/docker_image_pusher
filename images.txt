@@ -1,1 +1,1 @@
-library/mysql:5.7
+library/mysql:5.7.49
